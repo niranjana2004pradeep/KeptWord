@@ -39,3 +39,27 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local development files
+*.log
+.DS_Store
+
+# EAS local credentials
+credentials.json
+
+# IDE
+.vscode/
+.idea/
